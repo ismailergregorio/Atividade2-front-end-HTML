@@ -1,9 +1,9 @@
-@import url("/Trabalho12.04.26/Style/nav.css");
-@import url("/Trabalho12.04.26/Style/SectionBoasVinda.css");
-@import url("/Trabalho12.04.26/Style/SectionSobre.css");
-@import url("/Trabalho12.04.26/Style/SectinServicos.css");
-@import url("/Trabalho12.04.26/Style/SectionExenplos.css");
-@import url("/Trabalho12.04.26/Style/footer.css");
+@import url("/Style/nav.css");
+@import url("/Style/SectionBoasVinda.css");
+@import url("/Style/SectionSobre.css");
+@import url("/Style/SectinServicos.css");
+@import url("/Style/SectionExenplos.css");
+@import url("/Style/footer.css");
 
 *,
 *::before,
@@ -40,7 +40,7 @@ input {
 body {
     background: var(--cor-de-fundo);
 
-    background-image: url("/Trabalho12.04.26/img/img03.png");
+    background-image: url("/img/img03.png");
     background-size: 120% 50%;
     background-position: center 2200px;
     background-repeat: no-repeat;
