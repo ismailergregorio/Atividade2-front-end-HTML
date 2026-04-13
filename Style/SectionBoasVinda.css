@@ -1,4 +1,4 @@
-.boas-vindas{
+.boas-vindas {
     background: var(--cor-de-fundo-secundaria);
     background-image: url("/img/img01.png");
     background-size: 100% 600px;
@@ -10,21 +10,47 @@
     justify-content: center;
     gap: 10rem;
 }
-.text-bem-vindo{
+
+.text-bem-vindo {
     width: 600px;
 }
-.text-bem-vindo h1{
+
+.text-bem-vindo h1 {
     font-size: 3.1rem;
     margin-bottom: 25px;
     color: var(--cor-fonte-2);
 }
-.text-bem-vindo h2{
+
+.text-bem-vindo h2 {
     font-size: 1.2rem;
     margin-bottom: 25px;
     color: var(--cor-fonte-3);
 }
 
-.boas-vindas img{
+.text-bem-vindo p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    color: var(--cor-fonte-3);
+}
+
+.boas-vindas img {
     width: 400px;
     height: 450px;
+}
+
+.boas-vindas button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--cor-de-fundo-secundaria);
+    padding: 10px;
+    border-radius: 25px;
+    color: var(--cor-fonte-1);
+    border: 1px solid var(--cor-fonte-3);
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.boas-vindas button:hover {
+    background: var(--cor-de-fundo-terceira);
 }
