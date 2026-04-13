@@ -1,0 +1,30 @@
+.boas-vindas{
+    background: var(--cor-de-fundo-secundaria);
+    background-image: url("/Trabalho12.04.26/img/img01.png");
+    background-size: 100% 600px;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10rem;
+}
+.text-bem-vindo{
+    width: 600px;
+}
+.text-bem-vindo h1{
+    font-size: 3.1rem;
+    margin-bottom: 25px;
+    color: var(--cor-fonte-2);
+}
+.text-bem-vindo h2{
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    color: var(--cor-fonte-3);
+}
+
+.boas-vindas img{
+    width: 400px;
+    height: 450px;
+}

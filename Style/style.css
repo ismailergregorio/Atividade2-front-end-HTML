@@ -1,0 +1,58 @@
+@import url("/Trabalho12.04.26/Style/nav.css");
+@import url("/Trabalho12.04.26/Style/SectionBoasVinda.css");
+@import url("/Trabalho12.04.26/Style/SectionSobre.css");
+@import url("/Trabalho12.04.26/Style/SectinServicos.css");
+@import url("/Trabalho12.04.26/Style/SectionExenplos.css");
+@import url("/Trabalho12.04.26/Style/footer.css");
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    line-height: 1.5;
+    font-family: Arial, sans-serif;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+button,
+input {
+    border: none;
+    outline: none;
+}
+
+body {
+    background: var(--cor-de-fundo);
+
+    background-image: url("/Trabalho12.04.26/img/img03.png");
+    background-size: 120% 50%;
+    background-position: center 2200px;
+    background-repeat: no-repeat;
+}
+
+:root {
+    --cor-de-fundo: #041C32;
+    --cor-de-fundo-secundaria: #052F42;
+    --cor-de-fundo-terceira: #05223D;
+    --cor-de-fundo-quarta: #094865;
+    --cor-de-fundo-terceira-trasparente: #05223dd2;
+    --cor-fonte-1: #cfcfcf;
+    --cor-fonte-2: #b9b9b9;
+    --cor-fonte-3: #717171;
+}
